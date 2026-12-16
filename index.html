@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abhiruddi Constructions</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="top-container">
+
+            <div class="top-contact">
+                <a id="phoneLink" aria-disabled="true">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span id="phoneText">Phone number</span>
+                </a>
+
+                <a id="emailLink" aria-disabled="true">
+                    <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                    <span id="emailText">Email address</span>
+                </a>
+            </div>
+
+            <p class="top-tagline">
+                Architecture <span>·</span>
+                Engineering <span>·</span>
+                Construction
+            </p>
+
+            <div class="top-social" aria-label="Social media">
+
+                <a data-social="whatsapp" aria-label="WhatsApp" aria-disabled="true">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a data-social="linkedin" aria-label="LinkedIn" aria-disabled="true">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a data-social="instagram" aria-label="Instagram" aria-disabled="true">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a data-social="facebook" aria-label="Facebook" aria-disabled="true">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a data-social="youtube" aria-label="YouTube" aria-disabled="true">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a data-social="x" aria-label="X" aria-disabled="true">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+<!-- Main Navbar -->
+<header class="main-header">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <a class="nav-brand" href="index.html"
+           aria-label="Abhiruddi Constructions">
+
+            <i class="fa-solid fa-city brand-icon"
+               aria-hidden="true"></i>
+
+            <span class="brand-text">
+                <strong data-en="ABHIRUDDI"
+                        data-kn="ಅಭಿವೃದ್ಧಿ">
+                    ABHIRUDDI
+                </strong>
+
+                <small data-en="CONSTRUCTIONS"
+                       data-kn="ಕನ್ಸ್ಟ್ರಕ್ಷನ್ಸ್">
+                    CONSTRUCTIONS
+                </small>
+            </span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links" id="navLinks"
+             aria-label="Main navigation">
+
+            <a href="index.html"
+               data-page="index.html"
+               data-en="Home"
+               data-kn="ಮುಖಪುಟ">Home</a>
+
+            <a href="about.html"
+               data-page="about.html"
+               data-en="About"
+               data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
+
+            <a href="services.html"
+               data-page="services.html"
+               data-en="Services"
+               data-kn="ಸೇವೆಗಳು">Services</a>
+
+            <a href="projects.html"
+               data-page="projects.html"
+               data-en="Projects"
+               data-kn="ಯೋಜನೆಗಳು">Projects</a>
+
+            <a href="index.html#contact"
+   data-page="contact"
+   data-en="Contact"
+   data-kn="ಸಂಪರ್ಕ">Contact</a>
+
+<!-- Mobile Start a Project Button -->
+<a href="index.html#contact" class="mobile-project-btn">
+
+    <span data-en="Start a Project"
+          data-kn="ಯೋಜನೆ ಆರಂಭಿಸಿ">
+        Start a Project
+    </span>
+
+    <i class="fa-solid fa-arrow-right"
+       aria-hidden="true"></i>
+
+</a>
+
+</nav>
+
+        <!-- Language and Quote Buttons -->
+        <div class="nav-actions">
+
+            <button class="language-btn"
+                    id="languageBtn"
+                    type="button"
+                    aria-label="Switch to Kannada">
+
+                <span id="languageText">EN / ಕನ್ನಡ</span>
+                <i class="fa-solid fa-globe"
+                   aria-hidden="true"></i>
+
+            </button>
+
+            <a href="index.html#contact" class="quote-btn">
+    <span data-en="Start a Project"
+          data-kn="ಯೋಜನೆ ಆರಂಭಿಸಿ">Start a Project</span>
+
+    <i class="fa-solid fa-arrow-right"
+       aria-hidden="true"></i>
+</a>
+
+            <!-- Mobile Hamburger Menu -->
+            <button class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <i class="fa-solid fa-bars"
+                   aria-hidden="true"></i>
+
+            </button>
+
+        </div>
+    </div>
+</header>
+
+<!-- ================= HOME BANNER ================= -->
+
+<main>
+
+    <section class="hero-banner" id="heroBanner">
+
+        <!-- Background Images -->
+
+        <div class="hero-slides" aria-hidden="true">
+
+    <img class="hero-slide active"
+         src="images/banner1.webp"
+         alt=""
+         fetchpriority="high">
+
+    <img class="hero-slide"
+         src="images/banner2.webp"
+         alt="">
+
+    <img class="hero-slide"
+         src="images/banner3.webp"
+         alt="">
+
+    <img class="hero-slide"
+         src="images/banner4.webp"
+         alt="">
+
+    <img class="hero-slide"
+         src="images/banner5.webp"
+         alt="">
+
+    <img class="hero-slide"
+         src="images/banner6.webp"
+         alt="">
+
+</div>
+
+        <!-- Green Overlay -->
+
+        <div class="hero-overlay"></div>
+
+        <!-- Banner Content -->
+
+        <div class="hero-container">
+
+           <p class="hero-tagline"
+   data-en="DESIGN · PLAN · BUILD"
+   data-kn="ವಿನ್ಯಾಸ · ಯೋಜನೆ · ನಿರ್ಮಾಣ">
+
+    DESIGN · PLAN · BUILD
+
+</p>
+
+<h1 class="hero-heading">
+
+    <span class="hero-heading-line"
+          data-en="WE BUILD YOUR"
+          data-kn="ನಿಮ್ಮ ಕನಸಿನ">
+
+        WE BUILD YOUR
+
+    </span>
+
+    <span class="hero-heading-line hero-second-line">
+
+<span class="hero-outline"
+      id="heroDreamWord"
+      data-en="DREAM"
+      data-kn="ಫ್ಲ್ಯಾಟ್‌ಗಳನ್ನು">
+
+    DREAM
+
+</span>
+
+<span id="heroRotateWord"
+      data-en="FLATS."
+      data-kn="ನಿರ್ಮಿಸುತ್ತೇವೆ.">
+
+    FLATS.
+
+</span>
+
+</span>
+
+</h1>
+
+<p class="hero-description"
+   data-en="From dream homes to modern offices and industrial buildings, we bring your vision to life with quality construction."
+   data-kn="ಕನಸಿನ ಮನೆಗಳಿಂದ ಆಧುನಿಕ ಕಚೇರಿಗಳು ಮತ್ತು ಕೈಗಾರಿಕಾ ಕಟ್ಟಡಗಳವರೆಗೆ, ಗುಣಮಟ್ಟದ ನಿರ್ಮಾಣದ ಮೂಲಕ ನಿಮ್ಮ ಕನಸುಗಳನ್ನು ನನಸಾಗಿಸುತ್ತೇವೆ.">
+
+    From dream homes to modern offices and industrial
+    buildings, we bring your vision to life with
+    quality construction.
+
+</p>
+
+            <!-- Banner Buttons -->
+
+            <div class="hero-actions">
+
+    <a href="services.html"
+       class="hero-btn hero-primary">
+
+        <span data-en="EXPLORE OUR SERVICES"
+              data-kn="ನಮ್ಮ ಸೇವೆಗಳನ್ನು ನೋಡಿ">
+
+            EXPLORE OUR SERVICES
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"
+           aria-hidden="true"></i>
+
+    </a>
+
+    <a href="#contact"
+       class="hero-btn hero-secondary">
+
+        <span data-en="START A PROJECT"
+              data-kn="ಯೋಜನೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ">
+
+            START A PROJECT
+
+        </span>
+
+        <i class="fa-solid fa-arrow-right"
+           aria-hidden="true"></i>
+
+    </a>
+
+</div>
+
+            <!-- Slider Controls -->
+
+            <div class="hero-controls">
+
+                <div class="hero-dots"
+                     role="group"
+                     aria-label="Banner images">
+
+                    <button type="button"
+                            class="hero-dot active"
+                            aria-label="Luxury villa"
+                            aria-pressed="true"></button>
+
+                    <button type="button"
+                            class="hero-dot"
+                            aria-label="Modern home"
+                            aria-pressed="false"></button>
+
+                    <button type="button"
+                            class="hero-dot"
+                            aria-label="Commercial office"
+                            aria-pressed="false"></button>
+
+                    <button type="button"
+                            class="hero-dot"
+                            aria-label="Industrial construction"
+                            aria-pressed="false"></button>
+
+                    <button type="button"
+                            class="hero-dot"
+                            aria-label="Premium apartments"
+                            aria-pressed="false"></button>
+
+                    <button type="button"
+                            class="hero-dot"
+                            aria-label="Commercial architecture"
+                            aria-pressed="false"></button>
+
+                </div>
+
+                <button type="button"
+                        class="hero-pause"
+                        id="heroPause"
+                        aria-label="Pause slideshow">
+
+                    <i class="fa-solid fa-pause"
+                       aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+            <p class="hero-visual-label"
+               data-en="Architectural concepts"
+               data-kn="ವಾಸ್ತುಶಿಲ್ಪ ವಿನ್ಯಾಸ ಮಾದರಿಗಳು">
+
+                Architectural concepts
+
+            </p>
+
+        </div>
+
+    </section>
+
+   <!-- ================= ABOUT US SECTION ================= -->
+
+<section class="home-about" id="about">
+
+    <div class="about-container">
+
+        <!-- Left Side Building Image -->
+
+        <div class="about-visual">
+
+            <figure class="about-picture">
+
+                <img src="images/banner2.webp"
+                     alt="Modern residential architectural concept"
+                     loading="lazy">
+
+                <figcaption
+                    data-en="Architectural concept"
+                    data-kn="ವಾಸ್ತುಶಿಲ್ಪ ವಿನ್ಯಾಸ ಮಾದರಿ">
+
+                    Architectural concept
+
+                </figcaption>
+
+            </figure>
+
+            <!-- Rotating Logo Seal -->
+
+            <div class="about-seal" aria-hidden="true">
+
+                <div class="about-seal-text"
+                     id="aboutSealText"></div>
+
+                <div class="about-seal-logo">
+
+                    <i class="fa-solid fa-city"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Side Content -->
+
+        <div class="about-content">
+
+            <p class="about-eyebrow"
+               data-en="ABOUT ABHIRUDDI CONSTRUCTIONS"
+               data-kn="ಅಭಿವೃದ್ಧಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ಸ್ ಬಗ್ಗೆ">
+
+                ABOUT ABHIRUDDI CONSTRUCTIONS
+
+            </p>
+
+
+            <h2 class="about-heading"
+                data-en="Why Choose Abhiruddi Constructions?"
+                data-kn="ಅಭಿವೃದ್ಧಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ಸ್ ಅನ್ನು ಏಕೆ ಆಯ್ಕೆ ಮಾಡಬೇಕು?">
+
+                Why Choose Abhiruddi Constructions?
+
+            </h2>
+
+
+            <p class="about-description"
+               data-en="At Abhiruddi Constructions, we focus on building beautiful homes, modern commercial buildings and reliable industrial facilities with quality, care and attention to detail."
+               data-kn="ಅಭಿವೃದ್ಧಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ಸ್‌ನಲ್ಲಿ ಸುಂದರ ಮನೆಗಳು, ಆಧುನಿಕ ವಾಣಿಜ್ಯ ಕಟ್ಟಡಗಳು ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಕೈಗಾರಿಕಾ ಕಟ್ಟಡಗಳನ್ನು ಗುಣಮಟ್ಟ ಹಾಗೂ ಕಾಳಜಿಯಿಂದ ನಿರ್ಮಿಸುವುದಕ್ಕೆ ಆದ್ಯತೆ ನೀಡುತ್ತೇವೆ.">
+
+                At Abhiruddi Constructions, we focus on
+                building beautiful homes, modern commercial
+                buildings and reliable industrial facilities
+                with quality, care and attention to detail.
+
+            </p>
+
+
+            <p class="about-description about-second-description"
+               data-en="From the first plan to the final finish, our approach combines thoughtful design, careful planning and clear communication."
+               data-kn="ಮೊದಲ ಯೋಜನೆಯಿಂದ ಅಂತಿಮ ಹಂತದವರೆಗೆ ಉತ್ತಮ ವಿನ್ಯಾಸ, ಸೂಕ್ತ ಯೋಜನೆ ಮತ್ತು ಸ್ಪಷ್ಟ ಸಂವಹನಕ್ಕೆ ನಾವು ಆದ್ಯತೆ ನೀಡುತ್ತೇವೆ.">
+
+                From the first plan to the final finish,
+                our approach combines thoughtful design,
+                careful planning and clear communication.
+
+            </p>
+
+
+            <!-- Quality Features -->
+
+            <div class="about-features">
+
+                <div class="about-feature">
+
+                    <i class="fa-solid fa-shield-halved"
+                       aria-hidden="true"></i>
+
+                    <div>
+
+                        <h3 data-en="Quality & Durability"
+                            data-kn="ಗುಣಮಟ್ಟ ಮತ್ತು ಬಾಳಿಕೆ">
+
+                            Quality &amp; Durability
+
+                        </h3>
+
+                        <p data-en="A focus on strong materials and lasting construction."
+                           data-kn="ಉತ್ತಮ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ದೀರ್ಘಕಾಲ ಬಾಳಿಕೆ ಬರುವ ನಿರ್ಮಾಣಕ್ಕೆ ಆದ್ಯತೆ.">
+
+                            A focus on strong materials
+                            and lasting construction.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-feature">
+
+                    <i class="fa-solid fa-users"
+                       aria-hidden="true"></i>
+
+                    <div>
+
+                        <h3 data-en="Dedicated Team"
+                            data-kn="ಸಮರ್ಪಿತ ತಂಡ">
+
+                            Dedicated Team
+
+                        </h3>
+
+                        <p data-en="A coordinated approach to every project."
+                           data-kn="ಪ್ರತಿಯೊಂದು ಯೋಜನೆಗೂ ಸಮನ್ವಯದ ವಿಧಾನ.">
+
+                            A coordinated approach
+                            to every project.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-feature">
+
+                    <i class="fa-solid fa-clock"
+                       aria-hidden="true"></i>
+
+                    <div>
+
+                        <h3 data-en="Timely Delivery"
+                            data-kn="ಸಮಯಕ್ಕೆ ಸರಿಯಾದ ವಿತರಣೆ">
+
+                            Timely Delivery
+
+                        </h3>
+
+                        <p data-en="Careful planning with respect for your time."
+                           data-kn="ನಿಮ್ಮ ಸಮಯಕ್ಕೆ ಗೌರವ ನೀಡಿ ಸೂಕ್ತ ಯೋಜನೆ ರೂಪಿಸುವುದು.">
+
+                            Careful planning with
+                            respect for your time.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-feature">
+
+                    <i class="fa-solid fa-handshake"
+                       aria-hidden="true"></i>
+
+                    <div>
+
+                        <h3 data-en="Transparency"
+                            data-kn="ಪಾರದರ್ಶಕತೆ">
+
+                            Transparency
+
+                        </h3>
+
+                        <p data-en="Clear communication throughout your project."
+                           data-kn="ಯೋಜನೆಯ ಪ್ರತಿಯೊಂದು ಹಂತದಲ್ಲೂ ಸ್ಪಷ್ಟ ಸಂವಹನ.">
+
+                            Clear communication
+                            throughout your project.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- About Page Button -->
+
+            <a href="about.html" class="about-btn">
+
+                <span data-en="More About Us"
+                      data-kn="ನಮ್ಮ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು">
+
+                    More About Us
+
+                </span>
+
+                <i class="fa-solid fa-arrow-right"
+                   aria-hidden="true"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section Will Be Added Later -->
+
+<div id="contact"></div>
+
+</main>
+
+</body>
+</html>
