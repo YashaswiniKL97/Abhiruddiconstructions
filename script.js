@@ -231,29 +231,33 @@ if (
 
     const aboutRevealObserver = new IntersectionObserver(
 
-        (entries, observer) => {
+    (entries) => {
 
-            entries.forEach(entry => {
+        entries.forEach(entry => {
 
-                if (entry.isIntersecting) {
+            if (!entry.isIntersecting) {
 
-                    entry.target.classList.add(
-                        "about-visible"
-                    );
+                entry.target.classList.remove(
+                    "about-visible"
+                );
 
-                    observer.unobserve(entry.target);
+            } else if (entry.intersectionRatio >= 0.1) {
 
-                }
+                entry.target.classList.add(
+                    "about-visible"
+                );
 
-            });
+            }
 
-        },
+        });
 
-        {
-            threshold: 0.1
-        }
+    },
 
-    );
+    {
+        threshold: [0, 0.1]
+    }
+
+);
 
 
     // Enable Animation For About Elements
@@ -695,12 +699,73 @@ if (homeNavbar && homeHero) {
 
     // Restore Correct Scroll State
 
-    window.addEventListener("pageshow", () => {
+window.addEventListener("pageshow", () => {
 
-        updateNavbarHeight();
+    updateNavbarHeight();
 
-        updateNavbarScroll();
+    updateNavbarScroll();
+
+});
+
+}
+
+
+/* ================= SERVICES BLUEPRINT SCROLL ANIMATION ================= */
+
+(() => {
+
+    const serviceCards = document.querySelectorAll(
+        ".home-services .home-service-card"
+    );
+
+    if (
+        !serviceCards.length ||
+        !("IntersectionObserver" in window) ||
+        window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches
+    ) {
+        return;
+    }
+
+
+    const serviceRevealObserver = new IntersectionObserver(
+
+    (entries) => {
+
+        entries.forEach((entry) => {
+
+            if (!entry.isIntersecting) {
+
+                entry.target.classList.remove(
+                    "service-reveal-visible"
+                );
+
+            } else if (entry.intersectionRatio >= 0.08) {
+
+                entry.target.classList.add(
+                    "service-reveal-visible"
+                );
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold: [0, 0.08]
+    }
+
+);
+
+
+    serviceCards.forEach((card) => {
+
+        card.classList.add("service-reveal-ready");
+
+        serviceRevealObserver.observe(card);
 
     });
 
-}
+})();

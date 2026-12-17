@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 :root {
     --dark-green: #083D2D;
     --deep-green: #052E23;
@@ -2093,6 +2095,935 @@ html[lang="kn"] .about-heading {
         opacity: 1;
         transform: none;
         transition: none;
+    }
+
+}
+/* ================= HOME SERVICES SECTION ================= */
+
+.home-services {
+    background: var(--cream);
+
+    padding: clamp(48px, 5vw, 80px) 0;
+
+    border-top: 1px solid rgba(8, 61, 45, 0.10);
+}
+
+.services-container {
+    width: min(92%, 1500px);
+    margin: 0 auto;
+}
+
+
+/* ================= SERVICES HEADER ================= */
+
+.services-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 32px;
+}
+
+.services-heading-content {
+    max-width: 870px;
+}
+
+.services-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #B85228;
+
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+}
+
+.services-eyebrow::before {
+    content: "";
+
+    width: 32px;
+    height: 2px;
+
+    background: var(--orange);
+
+    flex-shrink: 0;
+}
+
+
+/* Orange Main Heading */
+
+.services-heading {
+
+    font-family: "Arial Black", Arial, Helvetica, sans-serif;
+
+    color: #B85228;
+
+    font-size: clamp(2.2rem, 4vw, 3.8rem);
+
+    font-weight: 900;
+
+    letter-spacing: -0.045em;
+
+    line-height: 1.15;
+
+    margin-bottom: 14px;
+
+}
+
+.services-description {
+    color: #435349;
+
+    font-size: clamp(17px, 1.4vw, 20px);
+
+    line-height: 1.65;
+}
+
+
+/* ================= VIEW ALL SERVICES BUTTON ================= */
+
+.services-view-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    background: var(--orange);
+    color: var(--deep-green);
+
+    padding: 15px 24px;
+
+    border-radius: 40px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.services-view-btn i {
+    transition: transform 0.3s ease;
+}
+
+.services-view-btn:focus-visible {
+    outline: 2px solid var(--deep-green);
+    outline-offset: 4px;
+}
+
+
+/* ================= SERVICE CARDS GRID ================= */
+
+.services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: 48px 24px;
+}
+
+
+/* ================= DESKTOP ALTERNATING LAYOUT ================= */
+
+@media (min-width: 1051px) {
+
+    .services-grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+
+        column-gap: 20px;
+        row-gap: 55px;
+    }
+
+
+    /* Large Image On Left */
+
+    .home-service-card:nth-child(4n + 1) {
+
+        grid-column: 1 / 8;
+
+    }
+
+
+    /* Small Image On Right */
+
+    .home-service-card:nth-child(4n + 2) {
+
+        grid-column: 9 / 13;
+
+        margin-top: 85px;
+
+    }
+
+
+    /* Small Image On Left */
+
+    .home-service-card:nth-child(4n + 3) {
+
+        grid-column: 1 / 5;
+
+        margin-top: 85px;
+
+    }
+
+
+    /* Large Image On Right */
+
+    .home-service-card:nth-child(4n + 4) {
+
+        grid-column: 6 / 13;
+
+    }
+
+
+    /* Portrait Image Style */
+
+    .home-service-card:nth-child(4n + 2) .service-image img,
+    .home-service-card:nth-child(4n + 3) .service-image img {
+
+        aspect-ratio: 4 / 5;
+
+    }
+
+}
+
+
+/* ================= SERVICE CARD ================= */
+
+.home-service-card {
+
+    display: flex;
+    flex-direction: column;
+
+    background: transparent;
+
+    border: none;
+
+    border-radius: 0;
+
+    overflow: visible;
+
+    box-shadow: none;
+
+    min-width: 0;
+
+    transition: transform 0.35s ease;
+
+}
+
+
+/* ================= CARD IMAGE ================= */
+
+.service-image {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #EADCC5;
+}
+
+.service-image img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.6s ease;
+
+    border-radius: 12px;
+
+}
+
+
+/* Gradient At Bottom Of Image */
+
+.service-image::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(5, 46, 35, 0.35),
+        transparent 48%
+    );
+
+    pointer-events: none;
+}
+
+
+/* Image Category Label */
+
+.service-category {
+    position: absolute;
+
+    left: 15px;
+    top: 15px;
+    bottom: auto;
+
+    z-index: 2;
+
+    background: var(--deep-green);
+    color: var(--gold);
+
+    padding: 9px 16px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    max-width: calc(100% - 30px);
+
+    box-shadow: 0 4px 12px rgba(5, 46, 35, 0.15);
+}
+
+
+/* ================= SERVICE CARD CONTENT ================= */
+
+.service-card-content {
+
+    display: grid;
+
+    grid-template-columns: 40px minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 10px 14px;
+
+    padding: 20px 0 0;
+
+    flex: 1;
+
+}
+
+.service-icon {
+
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(232, 138, 80, 0.15);
+
+    color: #B85228;
+
+    font-size: 22px;
+
+    border-radius: 10px;
+
+}
+
+.service-card-content h3 {
+
+    color: var(--deep-green);
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    line-height: 1.35;
+
+}
+
+.service-card-content p {
+
+    grid-column: 2 / -1;
+
+    align-self: start;
+
+    color: #526057;
+
+    font-size: 16px;
+
+    line-height: 1.65;
+
+    max-width: 580px;
+
+}
+
+
+/* Architectural Concept Note */
+
+.services-image-note {
+
+    margin-top: 22px;
+
+    color: #526057;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+
+/* ================= HOVER ANIMATION ================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .home-service-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: none;
+
+}
+
+    .home-service-card:hover .service-image img {
+
+        transform: scale(1.06);
+
+    }
+
+    .services-view-btn:hover {
+
+        transform: translateY(-3px);
+
+    }
+
+    .services-view-btn:hover i {
+
+        transform: translateX(5px);
+
+    }
+
+}
+
+
+/* ================= KANNADA SERVICES ================= */
+
+html[lang="kn"] .services-heading {
+
+    font-family: "Nirmala UI", Arial, sans-serif;
+
+    font-size: clamp(2rem, 3.5vw, 3.4rem);
+
+    line-height: 1.35;
+
+    letter-spacing: 0;
+
+}
+
+html[lang="kn"] .services-eyebrow {
+
+    font-size: 18px;
+
+    letter-spacing: 0;
+
+}
+
+html[lang="kn"] .service-card-content h3 {
+
+    font-size: 21px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ================= TABLET SERVICES ================= */
+
+@media (max-width: 1050px) {
+
+    .services-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+
+    }
+
+    .services-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+}
+
+
+/* ================= MOBILE SERVICES ================= */
+
+@media (max-width: 600px) {
+
+    .home-services {
+
+        padding: 35px 0;
+
+    }
+
+    .services-container {
+
+        width: 92%;
+
+    }
+
+    .services-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+
+        margin-bottom: 24px;
+
+    }
+
+    .services-eyebrow {
+
+        font-size: 17px;
+
+        letter-spacing: 1px;
+
+        margin-bottom: 12px;
+
+    }
+
+    .services-heading {
+
+        font-size: clamp(2.1rem, 8.4vw, 2.85rem);
+
+        line-height: 1.2;
+
+    }
+
+    html[lang="kn"] .services-heading {
+
+        font-size: clamp(1.9rem, 7.4vw, 2.6rem);
+
+        line-height: 1.35;
+
+    }
+
+    .services-description {
+
+        font-size: 18px;
+
+        line-height: 1.6;
+
+    }
+
+    .services-view-btn {
+
+        font-size: 16px;
+
+        padding: 14px 22px;
+
+        min-height: 50px;
+
+    }
+
+
+    /* Mobile Image And Content Layout */
+
+.services-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 38px;
+
+}
+
+.home-service-card {
+
+    grid-column: auto;
+
+    margin-top: 0;
+
+    border-radius: 0;
+
+    background: transparent;
+
+    box-shadow: none;
+
+}
+
+.service-image {
+
+    border-radius: 12px;
+
+}
+
+.service-image img {
+
+    aspect-ratio: 16 / 10;
+
+    border-radius: 12px;
+
+}
+
+
+/* Taller Images On Mobile */
+
+.home-service-card:nth-child(4n + 2) .service-image img,
+.home-service-card:nth-child(4n + 3) .service-image img {
+
+    aspect-ratio: 4 / 3;
+
+}
+
+.service-category {
+
+    top: 12px;
+    left: 12px;
+
+    font-size: 14px;
+
+    padding: 8px 15px;
+
+}
+
+.service-card-content {
+
+    padding: 18px 0 0;
+
+    gap: 10px;
+
+}
+
+    .service-card-content h3 {
+
+        font-size: 20px;
+
+        line-height: 1.4;
+
+    }
+
+    html[lang="kn"] .service-card-content h3 {
+
+        font-size: 20px;
+
+        line-height: 1.5;
+
+    }
+
+    .service-card-content p {
+
+        font-size: 17px;
+
+        line-height: 1.65;
+
+    }
+
+    .services-image-note {
+
+        font-size: 15px;
+
+        line-height: 1.5;
+
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-service-card,
+    .service-image img,
+    .services-view-btn,
+    .services-view-btn i {
+
+        transition: none;
+
+    }
+
+}
+
+
+/* ================= PREMIUM SERVICES TYPOGRAPHY ================= */
+
+.home-services {
+    font-family: "Manrope", Arial, sans-serif;
+}
+
+
+/* Main Heading */
+
+.home-services .services-heading {
+
+    font-family: "Space Grotesk", Arial, sans-serif;
+
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+
+}
+
+
+/* Service Titles */
+
+.home-services .service-card-content h3 {
+
+    font-family: "Space Grotesk", Arial, sans-serif;
+
+    font-weight: 700;
+
+    letter-spacing: -0.025em;
+
+}
+
+
+/* Description Font */
+
+.home-services .services-description,
+.home-services .service-card-content p {
+
+    font-weight: 500;
+
+}
+
+
+/* Image Category Label */
+
+.home-services .service-category {
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+/* ================= KANNADA TYPOGRAPHY ================= */
+
+html[lang="kn"] .home-services,
+html[lang="kn"] .home-services .services-heading,
+html[lang="kn"] .home-services .service-card-content h3 {
+
+    font-family: "Noto Sans Kannada", "Nirmala UI", sans-serif;
+
+    letter-spacing: 0;
+
+}
+
+html[lang="kn"] .home-services .service-category {
+
+    letter-spacing: 0;
+
+}
+
+
+/* ================= ARCHITECTURAL BLUEPRINT REVEAL ================= */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    /* Blueprint Overlay */
+
+    .home-services .service-image::before {
+
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 3;
+
+        pointer-events: none;
+
+        background-color: #083D2D;
+
+        background-image:
+
+            linear-gradient(
+                rgba(243, 209, 122, 0.22) 1px,
+                transparent 1px
+            ),
+
+            linear-gradient(
+                90deg,
+                rgba(243, 209, 122, 0.22) 1px,
+                transparent 1px
+            );
+
+        background-size: 28px 28px;
+
+        opacity: 0;
+
+    }
+
+
+    /* Before Scroll Reveal */
+
+    .service-reveal-ready:not(.service-reveal-visible)
+    .service-image::before {
+
+        opacity: 1;
+
+    }
+
+
+    /* Image Reveal Animation */
+
+    .service-reveal-visible .service-image::before {
+
+        animation: blueprintReveal 1.2s
+            cubic-bezier(0.65, 0, 0.2, 1) both;
+
+    }
+
+
+    @keyframes blueprintReveal {
+
+        0% {
+
+            opacity: 1;
+
+            clip-path: polygon(
+                0 0,
+                100% 0,
+                100% 100%,
+                0 100%
+            );
+
+        }
+
+        55% {
+
+            opacity: 1;
+
+            clip-path: polygon(
+                65% 0,
+                100% 0,
+                100% 100%,
+                40% 100%
+            );
+
+        }
+
+        100% {
+
+            opacity: 0;
+
+            clip-path: polygon(
+                100% 0,
+                100% 0,
+                100% 100%,
+                100% 100%
+            );
+
+        }
+
+    }
+
+
+    /* Service Content Reveal */
+
+    .service-reveal-ready:not(.service-reveal-visible)
+    .service-card-content {
+
+        opacity: 0;
+
+        transform: translateY(12px);
+
+    }
+
+
+    .service-reveal-visible .service-card-content {
+
+        animation: architecturalTextReveal
+            0.7s ease 0.35s both;
+
+    }
+
+
+    @keyframes architecturalTextReveal {
+
+        from {
+
+            opacity: 0;
+
+            transform: translateY(12px);
+
+        }
+
+        to {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+        }
+
+    }
+
+}
+
+
+/* ================= MOBILE OPTIMIZATION ================= */
+
+@media (max-width: 768px) {
+
+    .home-services .service-card-content h3 {
+
+        font-size: 22px;
+
+        line-height: 1.35;
+
+    }
+
+    html[lang="kn"] .home-services .service-card-content h3 {
+
+        font-size: 21px;
+
+        line-height: 1.5;
+
+    }
+
+    .home-services .service-card-content p {
+
+        font-size: 17px;
+
+        line-height: 1.65;
+
+    }
+
+    .service-reveal-visible .service-image::before {
+
+        animation-duration: 0.9s;
+
+    }
+
+}
+/* ================= GLOBAL MOBILE SCALING ================= */
+
+@media (max-width: 600px) {
+
+    body {
+        zoom: 1.08;
+    }
+
+    html[lang="en"] .hero-heading-line {
+        white-space: normal;
     }
 
 }
